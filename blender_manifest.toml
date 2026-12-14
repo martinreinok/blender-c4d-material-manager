@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+
+id = "c4d_material_manager"
+version = "1.0.1"
+name = "C4D Material Manager"
+tagline = "Cinema 4D style material browser with previews and drag and drop"
+maintainer = "Martin Reinok"
+type = "add-on"
+
+tags = ["Material", "User Interface"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/.gitignore",
+  "/tests/",
+  "/docs/",
+  "/dist/",
+  "*.zip",
+]
